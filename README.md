@@ -4,16 +4,9 @@
 
 Portafoli fictici de Laia Vidal, desenvolupadora a DigitalEvolution S.A. El projecte principal és Lletra Oberta, una llibreria independent fictícia de Santa Catalina (Palma). El web està en català i les dades del catàleg, la professional, els projectes i les activitats són inventades.
 
-## Executar el projecte
+## Entorn tècnic
 
-Cal Node.js 22.12 o posterior, npm i, per treballar amb el repositori, Git. Es pot obrir la carpeta amb Visual Studio Code. L’editor ofereix les extensions recomanades a la configuració del projecte.
-
-```bash
-npm ci
-npm run dev
-```
-
-Obre l’adreça que indica Vite al terminal. Per comprovar la compilació de producció executa `npm run build` i després `npm run preview`.
+El projecte utilitza Vite i requereix Node.js 22.12 o posterior.
 
 ## Pàgines i hooks
 
@@ -28,7 +21,6 @@ La navegació utilitza React Router. `usePage` també fa servir `useEffect` per 
 
 ## Documentació
 
-- [Publicació a GitHub i Netlify](docs/publicacio.md)
-- [Funcionament, crèdits i guió de verificació](docs/memoria.md)
+- [Memòria, funcionament i crèdits](docs/memoria.md)
 
 Els formularis funcionen en mode demostració per defecte. El projecte inclou la integració opcional amb Netlify Forms per rebre els missatges i altes. L’enviament mensual de correu requereix configurar un proveïdor de campanyes i un remitent real.
