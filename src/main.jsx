@@ -74,7 +74,7 @@ function Home() {
         <p>Una llibreria independent amb històries de prop i de lluny, lectures compartides i temps per triar el pròxim llibre.</p>
         <div className="actions"><Link className="btn" to="/projectes">Explora el catàleg</Link><Link className="btn outline" to="/butlleti">Llegeix el butlletí</Link></div>
       </div>
-      <figure className="hero-image"><img src="/llibreria.jpg" alt="Prestatgeries plenes de llibres en un interior amb llum càlida" width="1400" height="950" fetchPriority="high" /><figcaption>La llibreria · Santa Catalina</figcaption></figure>
+      <figure className="hero-image"><img src="/llibreria.jpg" alt="Prestatgeries plenes de llibres en un interior amb llum càlida" width="1400" height="950" fetchPriority="high" /><figcaption>Interior de llibreria · Imatge d’ambient</figcaption></figure>
     </section>
     <section className="selection"><div className="wrap"><div className="section-heading"><div><p className="eyebrow">A la taula de novetats</p><h2>Lectures de la casa</h2></div><Link className="text-link" to="/projectes">Tot el catàleg</Link></div>
       <div className="book-grid">{books.slice(0, 3).map(book => <Book key={book.title} book={book} saved={saved.includes(book.title)} onSave={() => updateSaved(draft => { const index = draft.indexOf(book.title); if (index >= 0) draft.splice(index, 1); else draft.push(book.title); })} />)}</div>
